@@ -41,9 +41,9 @@ function App() {
         logging: false,
       },
       jsPDF: {
-        unit: 'mm',
-        format: [130, 190],
-        orientation: 'portrait',
+        unit: 'mm' as const,
+        format: [130, 190] as [number, number],
+        orientation: 'portrait' as const,
       },
       pagebreak: { mode: 'avoid-all' },
     };
